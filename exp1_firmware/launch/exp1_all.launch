@@ -1,0 +1,10 @@
+<launch>
+  <!-- 启动所有实验 1 节点 -->
+  <node name="buzzer" pkg="exp1_firmware" type="buzzer_node.py" output="screen" />
+  <node name="servo_pwm" pkg="exp1_firmware" type="servo_pwm_node.py" output="screen" />
+  <node name="motor_ctrl" pkg="exp1_firmware" type="motor_ctrl_node.py" output="screen" />
+  <node name="cmdvel_bridge" pkg="exp1_firmware" type="cmdvel_bridge_node.py" output="screen" />
+  <node name="serial_servo" pkg="exp1_firmware" type="serial_servo_node.py" output="screen" />
+</launch>
+
+

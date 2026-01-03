@@ -1,0 +1,35 @@
+<!--
+实验三（深度相机堆栈）的ROS启动模板示例。
+这是一个模板——根据你的实际ROS包布局调整`pkg`和`type`/`node`。
+用法：复制到ROS包的`launch/`目录中并更新包名称。
+-->
+<launch>
+  <!-- 示例：启动RTAB-Map（如果已安装） -->
+  <!--
+  <include file="$(find rtabmap_ros)/launch/rtabmap.launch">
+    <arg name="rgb_topic" value="/camera/rgb/image_raw"/>
+    <arg name="depth_topic" value="/camera/depth/image_raw"/>
+  </include>
+  -->
+
+  <!-- 启动颜色检测节点（如果打包为ROS节点） -->
+  <!--
+  <node pkg="your_package_name" type="color_detection_cv.py" name="color_detection_cv" output="screen"/>
+  -->
+
+  <!-- 启动物体跟踪器（SORT） -->
+  <!--
+  <node pkg="your_package_name" type="sort_tracker.py" name="sort_tracker" output="screen"/>
+  -->
+
+  <!-- 启动包装器以转换/navigation/cmd JSON -> /cmd_vel Twist -->
+  <!-- 将'your_package_name'替换为安装ros_wrapper_cmd.py的包 -->
+  <node pkg="your_package_name" type="ros_wrapper_cmd.py" name="ros_wrapper_cmd" output="screen" />
+
+  <!-- 启动视觉跟随控制器 -->
+  <!--
+  <node pkg="your_package_name" type="visual_follow_controller.py" name="visual_follow_controller" output="screen"/>
+  -->
+</launch>
+
+

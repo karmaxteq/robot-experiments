@@ -1,0 +1,65 @@
+[
+  {
+    "file": "frame_000000.png",
+    "timestamp": 1767440966.577122,
+    "detections": [
+      {
+        "color": "blue",
+        "area": 11326.0,
+        "bbox": [
+          100,
+          60,
+          121,
+          121
+        ],
+        "centroid": [
+          160,
+          120
+        ],
+        "depth_mm": null
+      }
+    ]
+  },
+  {
+    "file": "frame_000001.png",
+    "timestamp": 1767440966.782122,
+    "detections": [
+      {
+        "color": "green",
+        "area": 11326.0,
+        "bbox": [
+          100,
+          60,
+          121,
+          121
+        ],
+        "centroid": [
+          160,
+          120
+        ],
+        "depth_mm": 3000
+      }
+    ]
+  },
+  {
+    "file": "frame_000002.png",
+    "timestamp": 1767440966.98497,
+    "detections": [
+      {
+        "color": "red",
+        "area": 11326.0,
+        "bbox": [
+          100,
+          60,
+          121,
+          121
+        ],
+        "centroid": [
+          160,
+          120
+        ],
+        "depth_mm": 1000
+      }
+    ]
+  }
+]
